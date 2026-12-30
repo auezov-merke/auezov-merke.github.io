@@ -1,0 +1,27 @@
+/* AUEZOV LIBRARY — portfolio, matching the existing heritage theme. */
+.v11-shortcuts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.v11-shortcut{min-width:0;gap:14px}
+.v11-shortcut>span:nth-child(2){min-width:0;overflow-wrap:break-word}
+.v11-shortcut.v11-portfolio strong{font-size:clamp(18px,1.5vw,24px)}
+.lp-portfolio{margin:8px 0 28px}
+.lp-heading{border-bottom:1px solid var(--heritage-gold);padding:18px 0 22px;margin-bottom:24px}
+.lp-heading h1{font-family:Georgia,serif;margin:0;color:var(--ink)}
+.lp-heading p{margin:9px 0 0;color:var(--muted);font-size:16px}
+.lp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.lp-card{border:1px solid var(--line);border-top:3px solid var(--heritage-gold);background:var(--paper);border-radius:9px;overflow:hidden;min-width:0;box-shadow:var(--shadow)}
+.lp-card summary{display:grid;grid-template-columns:40px minmax(0,1fr) 18px;gap:16px;align-items:center;min-height:105px;padding:19px 22px;cursor:pointer;list-style:none}
+.lp-card summary::-webkit-details-marker{display:none}
+.lp-card summary:hover{background:var(--soft)}
+.lp-card summary:focus-visible{outline:3px solid var(--heritage-gold);outline-offset:-4px}
+.lp-number{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--heritage-gold);border-radius:7px;font:700 18px Georgia,serif;color:var(--accent)}
+.lp-card h2{font:700 clamp(18px,1.6vw,24px)/1.2 Georgia,serif;margin:0;color:var(--ink);overflow-wrap:anywhere}
+.lp-chevron{width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);justify-self:center}
+.lp-card[open] .lp-chevron{transform:rotate(225deg)}
+.lp-content{border-top:1px solid var(--line);padding:14px 22px 20px}
+.lp-content p{margin:4px 0 14px;color:var(--muted)}
+.lp-empty{padding:12px;border:1px dashed var(--line);border-radius:6px;margin:0!important;font-size:14px}
+.lp-materials{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.lp-materials a{justify-content:flex-start;white-space:normal;overflow-wrap:anywhere}
+@media(min-width:621px) and (max-width:1650px){.header-inner{grid-template-columns:minmax(230px,1fr) auto;gap:3px 14px}.header nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:clamp(12px,2vw,24px)}.header .tools{grid-column:2;grid-row:1}}
+@media(min-width:621px) and (max-width:1300px){.v11-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.v11-shortcuts,.lp-grid{grid-template-columns:1fr}.lp-card summary{min-height:84px;padding:15px;gap:12px}.lp-heading{padding:12px 0 16px}.lp-content{padding:12px 15px 16px}}
